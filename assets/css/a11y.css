@@ -1,0 +1,288 @@
+/**
+ * Vita Septem - Acessibilidade (A11y)
+ * Estilos para melhorar a acessibilidade do sistema
+ */
+
+/* Modo de Alto Contraste */
+body.high-contrast {
+  /* Cores de alto contraste */
+  --color-primary: #ffdd00 !important;
+  --color-primary-light: #ffee55 !important;
+  --color-primary-dark: #e6c700 !important;
+  --color-secondary: #ffffff !important;
+  --color-secondary-light: #ffffff !important;
+  --color-secondary-dark: #eeeeee !important;
+  
+  /* Texto com alto contraste */
+  --color-text-primary: #ffffff !important;
+  --color-text-secondary: #eeeeee !important;
+  --color-text-tertiary: #dddddd !important;
+  
+  /* Fundos escuros para alto contraste */
+  --color-background: #000000 !important;
+  --color-background-light: #222222 !important;
+  
+  /* Cores de status com alto contraste */
+  --success: #00ff00 !important;
+  --success-600: #00dd00 !important;
+  --warning: #ffff00 !important;
+  --warning-600: #eeee00 !important;
+  --danger: #ff0000 !important;
+  --danger-600: #dd0000 !important;
+  --info: #00ffff !important;
+  --info-600: #00dddd !important;
+  
+  /* Bordas mais visíveis */
+  --ring: 0 0 0 3px #ffdd00 !important;
+}
+
+/* Melhorias para foco visível */
+body.keyboard-navigation a:focus,
+body.keyboard-navigation button:focus,
+body.keyboard-navigation input:focus,
+body.keyboard-navigation select:focus,
+body.keyboard-navigation textarea:focus,
+body.keyboard-navigation [tabindex]:focus {
+  outline: 3px solid var(--color-primary) !important;
+  outline-offset: 2px !important;
+  box-shadow: none !important;
+}
+
+/* Esconder foco quando não estiver usando teclado */
+body:not(.keyboard-navigation) :focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Melhorias para links */
+a {
+  text-decoration-skip-ink: auto;
+}
+
+body.high-contrast a {
+  text-decoration: underline;
+}
+
+/* Melhorias para botões no modo de alto contraste */
+body.high-contrast .btn {
+  border: 2px solid currentColor !important;
+}
+
+/* Melhorias para formulários */
+input, select, textarea {
+  font-size: 16px; /* Evita zoom em dispositivos móveis */
+}
+
+/* Melhorias para texto */
+body.high-contrast p,
+body.high-contrast li,
+body.high-contrast label,
+body.high-contrast input,
+body.high-contrast select,
+body.high-contrast textarea {
+  font-size: 1.05em !important; /* Texto ligeiramente maior */
+  line-height: 1.7 !important; /* Espaçamento entre linhas maior */
+}
+
+/* Melhorias para contrastes */
+body.high-contrast .card,
+body.high-contrast .modal,
+body.high-contrast .drawer,
+body.high-contrast .dropdown-menu,
+body.high-contrast .toast {
+  border: 2px solid #ffffff !important;
+}
+
+/* Botão de alto contraste */
+.btn-high-contrast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  background: var(--color-background-light);
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: var(--shadow);
+}
+
+.btn-high-contrast svg {
+  width: 24px;
+  height: 24px;
+  color: var(--color-primary);
+}
+
+/* Melhorias para tabelas */
+body.high-contrast table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+body.high-contrast th,
+body.high-contrast td {
+  border: 1px solid #ffffff !important;
+}
+
+/* Melhorias para navegação por teclado */
+[tabindex]:focus {
+  position: relative;
+  z-index: 1;
+}
+
+/* Melhorias para tooltips */
+body.high-contrast .tooltip::after {
+  background: #000000 !important;
+  color: #ffdd00 !important;
+  border: 2px solid #ffdd00 !important;
+}
+
+/* Melhorias para badges */
+body.high-contrast .badge {
+  border: 1px solid currentColor !important;
+}
+
+/* Melhorias para alertas */
+body.high-contrast .alert {
+  border: 2px solid currentColor !important;
+}
+
+/* Melhorias para modais */
+body.high-contrast .modal-backdrop {
+  background: rgba(0, 0, 0, 0.9) !important;
+}
+
+/* Melhorias para drawers */
+body.high-contrast .drawer-backdrop {
+  background: rgba(0, 0, 0, 0.9) !important;
+}
+
+/* Melhorias para scrollbars */
+body.high-contrast *::-webkit-scrollbar-thumb {
+  background: #ffdd00 !important;
+  border: 2px solid #000000 !important;
+}
+
+body.high-contrast *::-webkit-scrollbar-track {
+  background: #333333 !important;
+}
+
+/* Melhorias para inputs */
+body.high-contrast input::placeholder,
+body.high-contrast textarea::placeholder {
+  color: #aaaaaa !important;
+  opacity: 1 !important;
+}
+
+/* Melhorias para botões desabilitados */
+body.high-contrast .btn:disabled,
+body.high-contrast .btn.disabled {
+  opacity: 0.5 !important;
+  background: #555555 !important;
+  color: #aaaaaa !important;
+}
+
+/* Melhorias para navegação por teclado em dropdowns */
+body.high-contrast .dropdown-item:focus {
+  background: #ffdd00 !important;
+  color: #000000 !important;
+}
+
+/* Melhorias para tabs */
+body.high-contrast .tab.active {
+  background: #333333 !important;
+  border-bottom-color: #ffdd00 !important;
+  color: #ffdd00 !important;
+}
+
+/* Melhorias para paginação */
+body.high-contrast .pagination-item.active {
+  background: #ffdd00 !important;
+  color: #000000 !important;
+}
+
+/* Melhorias para toasts */
+body.high-contrast .toast {
+  background: #222222 !important;
+  border-left: 4px solid currentColor !important;
+}
+
+/* Melhorias para progress bars */
+body.high-contrast .progress {
+  border: 1px solid #ffffff !important;
+}
+
+body.high-contrast .progress-bar {
+  background: #ffdd00 !important;
+}
+
+/* Melhorias para kanban */
+body.high-contrast .kanban-card {
+  border: 2px solid #ffffff !important;
+}
+
+/* Melhorias para uploader */
+body.high-contrast .uploader {
+  border: 2px dashed #ffffff !important;
+}
+
+/* Melhorias para timeline */
+body.high-contrast .timeline::before {
+  background: #ffffff !important;
+}
+
+body.high-contrast .timeline-dot {
+  background: #ffdd00 !important;
+  border: 2px solid #000000 !important;
+}
+
+/* Melhorias para steps */
+body.high-contrast .step:not(:last-child)::after {
+  background: #ffffff !important;
+}
+
+body.high-contrast .step.completed:not(:last-child)::after {
+  background: #ffdd00 !important;
+}
+
+body.high-contrast .step-icon {
+  border: 2px solid #ffffff !important;
+}
+
+body.high-contrast .step.active .step-icon,
+body.high-contrast .step.completed .step-icon {
+  border-color: #ffdd00 !important;
+  background: #000000 !important;
+}
+
+/* Melhorias para skip links (navegação por teclado) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primary);
+  color: #ffffff;
+  padding: 8px 16px;
+  z-index: 1001;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Media query para preferências de redução de movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

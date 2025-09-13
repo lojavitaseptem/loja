@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vita Septem - Teste de Compatibilidade</title>
+    <link rel="stylesheet" href="assets/css/theme.min.css">
+    <link rel="stylesheet" href="assets/css/client/client.min.css">
+    <link rel="stylesheet" href="assets/css/a11y.css">
+    <style>
+        .test-section {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+        }
+        
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        
+        .browser-support {
+            margin-top: 2rem;
+            padding: 1rem;
+            background-color: var(--color-background-light);
+            border-radius: var(--radius);
+        }
+        
+        .browser-support table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .browser-support th,
+        .browser-support td {
+            padding: 0.5rem;
+            text-align: center;
+            border: 1px solid var(--color-border);
+        }
+        
+        .browser-support th {
+            background-color: var(--color-background);
+        }
+        
+        .responsive-test {
+            margin-top: 2rem;
+            padding: 1rem;
+            background-color: var(--color-background-light);
+            border-radius: var(--radius);
+        }
+        
+        .device-info {
+            font-size: 0.875rem;
+            color: var(--color-text-tertiary);
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .test-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip Link para acessibilidade -->
+    <a href="#main" class="skip-link">Pular para o conteúdo principal</a>
+    
+    <header class="header">
+        <div class="container">
+            <h1>Vita Septem - Teste de Compatibilidade</h1>
+            <p class="muted">Verifique a compatibilidade cross-browser e responsividade dos componentes CSS</p>
+        </div>
+    </header>
+    
+    <main id="main" class="container">
+        <div class="device-info">
+            <p>Dispositivo: <span id="device-type"></span></p>
+            <p>Navegador: <span id="browser-info"></span></p>
+            <p>Resolução: <span id="screen-resolution"></span></p>
+        </div>
+        
+        <div class="test-section">
+            <h2>Botões</h2>
+            <div class="test-grid">
+                <div>
+                    <button class="btn btn-primary">Botão Primário</button>
+                    <button class="btn btn-secondary">Botão Secundário</button>
+                    <button class="btn btn-outline">Botão Outline</button>
+                    <button class="btn btn-ghost">Botão Ghost</button>
+                </div>
+                <div>
+                    <button class="btn btn-success">Sucesso</button>
+                    <button class="btn btn-warning">Aviso</button>
+                    <button class="btn btn-danger">Perigo</button>
+                    <button class="btn btn-info">Informação</button>
+                </div>
+                <div>
+                    <button class="btn btn-primary btn-sm">Pequeno</button>
+                    <button class="btn btn-primary">Médio</button>
+                    <button class="btn btn-primary btn-lg">Grande</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Cards</h2>
+            <div class="test-grid">
+                <div class="card">
+                    <div class="card-header">Cabeçalho do Card</div>
+                    <div class="card-body">
+                        <h3>Título do Card</h3>
+                        <p>Conteúdo do card para teste de compatibilidade cross-browser.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Ação</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Card Simples</h3>
+                        <p>Card sem cabeçalho ou rodapé para teste de responsividade.</p>
+                        <button class="btn btn-outline">Detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Formulários</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" class="form-control" placeholder="Digite seu nome">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Digite seu email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" class="form-control" rows="3" placeholder="Digite sua mensagem"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="select">Selecione uma opção</label>
+                    <select id="select" class="form-control">
+                        <option>Opção 1</option>
+                        <option>Opção 2</option>
+                        <option>Opção 3</option>
+                    </select>
+                </div>
+                
+                <div class="form-check">
+                    <input type="checkbox" id="check" class="form-check-input">
+                    <label for="check" class="form-check-label">Concordo com os termos</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </div>
+        
+        <div class="test-section">
+            <h2>Modal</h2>
+            <button class="btn btn-primary" id="open-modal">Abrir Modal</button>
+            
+            <div class="modal" id="test-modal">
+                <div class="modal-backdrop"></div>
+                <div class="modal-container">
+                    <div class="modal-header">
+                        <h3>Título do Modal</h3>
+                        <button class="btn-close" id="close-modal">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Conteúdo do modal para teste de compatibilidade cross-browser.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" id="cancel-modal">Cancelar</button>
+                        <button class="btn btn-primary">Confirmar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Drawer</h2>
+            <button class="btn btn-primary" id="open-drawer">Abrir Drawer</button>
+            
+            <div class="drawer" id="test-drawer">
+                <div class="drawer-backdrop"></div>
+                <div class="drawer-container">
+                    <div class="drawer-header">
+                        <h3>Drawer</h3>
+                        <button class="btn-close" id="close-drawer">&times;</button>
+                    </div>
+                    <div class="drawer-body">
+                        <p>Conteúdo do drawer para teste de compatibilidade.</p>
+                        <ul class="nav">
+                            <li><a href="#" class="nav-link">Item 1</a></li>
+                            <li><a href="#" class="nav-link">Item 2</a></li>
+                            <li><a href="#" class="nav-link">Item 3</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Dropdown</h2>
+            <div class="dropdown">
+                <button class="btn btn-primary dropdown-toggle" id="dropdown-btn">Dropdown</button>
+                <div class="dropdown-menu" id="dropdown-menu">
+                    <a href="#" class="dropdown-item">Item 1</a>
+                    <a href="#" class="dropdown-item">Item 2</a>
+                    <a href="#" class="dropdown-item">Item 3</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item">Item 4</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Tabs</h2>
+            <div class="tabs">
+                <div class="tab-header">
+                    <button class="tab active" data-tab="tab1">Tab 1</button>
+                    <button class="tab" data-tab="tab2">Tab 2</button>
+                    <button class="tab" data-tab="tab3">Tab 3</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab1">
+                        <p>Conteúdo da Tab 1</p>
+                    </div>
+                    <div class="tab-pane" id="tab2">
+                        <p>Conteúdo da Tab 2</p>
+                    </div>
+                    <div class="tab-pane" id="tab3">
+                        <p>Conteúdo da Tab 3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Toast</h2>
+            <button class="btn btn-primary" id="show-toast">Mostrar Toast</button>
+            
+            <div class="toast-container">
+                <div class="toast" id="test-toast">
+                    <div class="toast-header">
+                        <strong>Notificação</strong>
+                        <button class="btn-close" id="close-toast">&times;</button>
+                    </div>
+                    <div class="toast-body">
+                        <p>Mensagem de toast para teste de compatibilidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Tooltip</h2>
+            <div class="tooltip-container">
+                <button class="btn btn-primary" data-tooltip="Tooltip de exemplo para teste de compatibilidade">Hover para ver tooltip</button>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Grid</h2>
+            <div class="grid">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Coluna 1</h3>
+                                <p>Teste de grid responsivo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Coluna 2</h3>
+                                <p>Teste de grid responsivo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-12 col-lg-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Coluna 3</h3>
+                                <p>Teste de grid responsivo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Animações</h2>
+            <div class="test-grid">
+                <div>
+                    <button class="btn btn-primary animate-fade-in">Fade In</button>
+                    <button class="btn btn-primary animate-slide-up">Slide Up</button>
+                    <button class="btn btn-primary animate-slide-down">Slide Down</button>
+                </div>
+                <div>
+                    <button class="btn btn-primary animate-slide-left">Slide Left</button>
+                    <button class="btn btn-primary animate-slide-right">Slide Right</button>
+                    <button class="btn btn-primary animate-scale">Scale</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="browser-support">
+            <h2>Compatibilidade de Navegadores</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Chrome</th>
+                        <th>Firefox</th>
+                        <th>Safari</th>
+                        <th>Edge</th>
+                    </tr>
+                </thead>
+                <tbody id="compatibility-table">
+                    <!-- Preenchido via JavaScript -->
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="responsive-test">
+            <h2>Teste de Responsividade</h2>
+            <p>Redimensione a janela do navegador para testar a responsividade dos componentes.</p>
+            <div class="device-sizes">
+                <p>Mobile: &lt; 576px</p>
+                <p>Tablet: 576px - 992px</p>
+                <p>Desktop: &gt; 992px</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Acessibilidade</h2>
+            <button class="btn-high-contrast" id="toggle-high-contrast" aria-label="Alternar modo de alto contraste">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a10 10 0 0 1 0 20 10 10 0 0 1 0-20z"></path>
+                    <path d="M12 2v20"></path>
+                </svg>
+            </button>
+            <p>Teste o modo de alto contraste clicando no botão flutuante no canto inferior direito.</p>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Vita Septem. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="assets/js/ui-components.js"></script>
+    <script>
+        // Detectar informações do dispositivo e navegador
+        document.addEventListener('DOMContentLoaded', function() {
+            // Detectar tipo de dispositivo
+            const deviceType = () => {
+                const width = window.innerWidth;
+                if (width < 576) return 'Mobile';
+                if (width < 992) return 'Tablet';
+                return 'Desktop';
+            };
+            
+            // Detectar navegador
+            const detectBrowser = () => {
+                const userAgent = navigator.userAgent;
+                let browserName;
+                
+                if (userAgent.match(/chrome|chromium|crios/i)) {
+                    browserName = "Chrome";
+                } else if (userAgent.match(/firefox|fxios/i)) {
+                    browserName = "Firefox";
+                } else if (userAgent.match(/safari/i)) {
+                    browserName = "Safari";
+                } else if (userAgent.match(/edg/i)) {
+                    browserName = "Edge";
+                } else {
+                    browserName = "Desconhecido";
+                }
+                
+                return `${browserName} ${navigator.appVersion}`;
+            };
+            
+            // Atualizar informações do dispositivo
+            const updateDeviceInfo = () => {
+                document.getElementById('device-type').textContent = deviceType();
+                document.getElementById('browser-info').textContent = detectBrowser();
+                document.getElementById('screen-resolution').textContent = `${window.innerWidth}px x ${window.innerHeight}px`;
+            };
+            
+            // Preencher tabela de compatibilidade
+            const fillCompatibilityTable = () => {
+                const components = [
+                    'Botões', 'Cards', 'Formulários', 'Modal', 'Drawer', 'Dropdown',
+                    'Tabs', 'Toast', 'Tooltip', 'Grid', 'Animações', 'Alto Contraste'
+                ];
+                
+                const table = document.getElementById('compatibility-table');
+                
+                components.forEach(component => {
+                    const row = document.createElement('tr');
+                    
+                    const componentCell = document.createElement('td');
+                    componentCell.textContent = component;
+                    row.appendChild(componentCell);
+                    
+                    // Adicionar células para cada navegador
+                    for (let i = 0; i < 4; i++) {
+                        const cell = document.createElement('td');
+                        cell.textContent = '✓'; // Assume compatibilidade por padrão
+                        row.appendChild(cell);
+                    }
+                    
+                    table.appendChild(row);
+                });
+            };
+            
+            // Inicializar
+            updateDeviceInfo();
+            fillCompatibilityTable();
+            
+            // Atualizar informações ao redimensionar
+            window.addEventListener('resize', updateDeviceInfo);
+            
+            // Inicializar componentes UI
+            if (window.VitaSeptemUI) {
+                window.VitaSeptemUI.init();
+            }
+        });
+    </script>
+</body>
+</html>

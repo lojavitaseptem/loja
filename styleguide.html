@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vita Septem - Guia de Estilo</title>
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/client/client.css">
+  <style>
+    /* Estilos específicos para o guia de estilo */
+    .styleguide-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    
+    .styleguide-section {
+      margin-bottom: 3rem;
+      padding: 2rem;
+      border-radius: var(--radius);
+      background: var(--color-background-light);
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    
+    .styleguide-title {
+      font-family: var(--ff-serif);
+      font-size: var(--fs-28);
+      margin-bottom: 1.5rem;
+      color: var(--color-primary);
+      border-bottom: 1px solid rgba(255,255,255,.12);
+      padding-bottom: 0.5rem;
+    }
+    
+    .styleguide-subtitle {
+      font-size: var(--fs-20);
+      margin: 2rem 0 1rem;
+      color: var(--color-text-primary);
+    }
+    
+    .color-grid,
+    .spacing-grid,
+    .typography-grid,
+    .component-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    
+    .color-item {
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+    
+    .color-preview {
+      height: 100px;
+      width: 100%;
+    }
+    
+    .color-info {
+      padding: 0.75rem;
+      background: rgba(0,0,0,.2);
+      font-size: var(--fs-14);
+    }
+    
+    .color-name {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    
+    .color-value {
+      font-family: monospace;
+      font-size: var(--fs-12);
+      color: var(--color-text-secondary);
+    }
+    
+    .spacing-item {
+      background: rgba(79, 70, 229, 0.2);
+      border: 1px dashed rgba(79, 70, 229, 0.5);
+      border-radius: var(--radius-xs);
+      padding: 0.5rem;
+      text-align: center;
+    }
+    
+    .spacing-preview {
+      background: rgba(79, 70, 229, 0.3);
+      margin: 0 auto;
+    }
+    
+    .spacing-label {
+      margin-top: 0.5rem;
+      font-size: var(--fs-12);
+      font-family: monospace;
+    }
+    
+    .typography-item {
+      margin-bottom: 1rem;
+    }
+    
+    .typography-preview {
+      margin-bottom: 0.25rem;
+    }
+    
+    .typography-info {
+      font-size: var(--fs-12);
+      font-family: monospace;
+      color: var(--color-text-secondary);
+      background: rgba(0,0,0,.2);
+      padding: 0.25rem 0.5rem;
+      border-radius: var(--radius-xs);
+    }
+    
+    .component-item {
+      padding: 1.5rem;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius-sm);
+      background: rgba(0,0,0,.2);
+    }
+    
+    .component-title {
+      font-size: var(--fs-16);
+      margin-bottom: 1rem;
+      color: var(--color-text-primary);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      padding-bottom: 0.5rem;
+    }
+    
+    .component-preview {
+      margin-bottom: 1rem;
+    }
+    
+    .component-code {
+      background: rgba(0,0,0,.3);
+      padding: 1rem;
+      border-radius: var(--radius-xs);
+      font-family: monospace;
+      font-size: var(--fs-14);
+      overflow-x: auto;
+      color: var(--color-text-secondary);
+    }
+    
+    .utility-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    
+    .utility-category {
+      margin-bottom: 2rem;
+    }
+    
+    .utility-title {
+      font-size: var(--fs-16);
+      margin-bottom: 0.5rem;
+      color: var(--color-primary);
+    }
+    
+    .utility-list {
+      background: rgba(0,0,0,.2);
+      padding: 1rem;
+      border-radius: var(--radius-xs);
+      font-family: monospace;
+      font-size: var(--fs-14);
+    }
+    
+    .utility-item {
+      margin-bottom: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+    }
+    
+    .utility-class {
+      color: var(--color-primary);
+    }
+    
+    .utility-desc {
+      color: var(--color-text-secondary);
+      font-size: var(--fs-12);
+    }
+    
+    .animation-demo {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    
+    .animation-item {
+      width: 100px;
+      height: 100px;
+      background: var(--color-primary);
+      border-radius: var(--radius-sm);
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .color-grid,
+      .spacing-grid,
+      .typography-grid,
+      .component-grid,
+      .utility-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="styleguide-container">
+    <header>
+      <h1 class="styleguide-title">Vita Septem - Guia de Estilo</h1>
+      <p>Este guia documenta o sistema de design CSS do Vita Septem, incluindo tokens, componentes, utilitários e animações.</p>
+    </header>
+    
+    <!-- Tokens de Design -->
+    <section class="styleguide-section" id="tokens">
+      <h2 class="styleguide-subtitle">Tokens de Design</h2>
+      
+      <!-- Cores -->
+      <h3 class="styleguide-subtitle">Cores</h3>
+      <div class="color-grid">
+        <!-- Cores Primárias -->
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-primary);"></div>
+          <div class="color-info">
+            <div class="color-name">Primária</div>
+            <div class="color-value">--color-primary</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-primary-light);"></div>
+          <div class="color-info">
+            <div class="color-name">Primária Clara</div>
+            <div class="color-value">--color-primary-light</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-primary-dark);"></div>
+          <div class="color-info">
+            <div class="color-name">Primária Escura</div>
+            <div class="color-value">--color-primary-dark</div>
+          </div>
+        </div>
+        
+        <!-- Cores Secundárias -->
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-secondary);"></div>
+          <div class="color-info">
+            <div class="color-name">Secundária</div>
+            <div class="color-value">--color-secondary</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-secondary-light);"></div>
+          <div class="color-info">
+            <div class="color-name">Secundária Clara</div>
+            <div class="color-value">--color-secondary-light</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-secondary-dark);"></div>
+          <div class="color-info">
+            <div class="color-name">Secundária Escura</div>
+            <div class="color-value">--color-secondary-dark</div>
+          </div>
+        </div>
+        
+        <!-- Cores de Fundo -->
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-background);"></div>
+          <div class="color-info">
+            <div class="color-name">Fundo</div>
+            <div class="color-value">--color-background</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-background-light);"></div>
+          <div class="color-info">
+            <div class="color-name">Fundo Claro</div>
+            <div class="color-value">--color-background-light</div>
+          </div>
+        </div>
+        
+        <!-- Cores de Texto -->
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-text-primary);"></div>
+          <div class="color-info">
+            <div class="color-name">Texto Primário</div>
+            <div class="color-value">--color-text-primary</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--color-text-secondary);"></div>
+          <div class="color-info">
+            <div class="color-name">Texto Secundário</div>
+            <div class="color-value">--color-text-secondary</div>
+          </div>
+        </div>
+        
+        <!-- Cores Semânticas -->
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--success);"></div>
+          <div class="color-info">
+            <div class="color-name">Sucesso</div>
+            <div class="color-value">--success</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--warning);"></div>
+          <div class="color-info">
+            <div class="color-name">Alerta</div>
+            <div class="color-value">--warning</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--danger);"></div>
+          <div class="color-info">
+            <div class="color-name">Perigo</div>
+            <div class="color-value">--danger</div>
+          </div>
+        </div>
+        <div class="color-item">
+          <div class="color-preview" style="background-color: var(--info);"></div>
+          <div class="color-info">
+            <div class="color-name">Informação</div>
+            <div class="color-value">--info</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Tipografia -->
+      <h3 class="styleguide-subtitle">Tipografia</h3>
+      <div class="typography-grid">
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-28); font-weight: 700;">Título H1</div>
+          <div class="typography-info">font-size: var(--fs-28); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-24); font-weight: 700;">Título H2</div>
+          <div class="typography-info">font-size: var(--fs-24); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-20); font-weight: 700;">Título H3</div>
+          <div class="typography-info">font-size: var(--fs-20); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-18); font-weight: 700;">Título H4</div>
+          <div class="typography-info">font-size: var(--fs-18); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-16); font-weight: 700;">Título H5</div>
+          <div class="typography-info">font-size: var(--fs-16); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-14); font-weight: 700;">Título H6</div>
+          <div class="typography-info">font-size: var(--fs-14); font-weight: 700;</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-16);">Texto padrão</div>
+          <div class="typography-info">font-size: var(--fs-16);</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-14); color: var(--color-text-secondary);">Texto secundário</div>
+          <div class="typography-info">font-size: var(--fs-14); color: var(--color-text-secondary);</div>
+        </div>
+        <div class="typography-item">
+          <div class="typography-preview" style="font-size: var(--fs-12); text-transform: uppercase; letter-spacing: 0.05em;">Texto pequeno</div>
+          <div class="typography-info">font-size: var(--fs-12); text-transform: uppercase; letter-spacing: 0.05em;</div>
+        </div>
+      </div>
+      
+      <!-- Espaçamento -->
+      <h3 class="styleguide-subtitle">Espaçamento</h3>
+      <div class="spacing-grid">
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-4); height: var(--sp-4);"></div>
+          <div class="spacing-label">--sp-4 (4px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-8); height: var(--sp-8);"></div>
+          <div class="spacing-label">--sp-8 (8px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-12); height: var(--sp-12);"></div>
+          <div class="spacing-label">--sp-12 (12px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-16); height: var(--sp-16);"></div>
+          <div class="spacing-label">--sp-16 (16px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-20); height: var(--sp-20);"></div>
+          <div class="spacing-label">--sp-20 (20px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-24); height: var(--sp-24);"></div>
+          <div class="spacing-label">--sp-24 (24px)</div>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-preview" style="width: var(--sp-32); height: var(--sp-32);"></div>
+          <div class="spacing-label">--sp-32 (32px)</div>
+        </div>
+      </div>
+      
+      <!-- Bordas e Sombras -->
+      <h3 class="styleguide-subtitle">Bordas e Sombras</h3>
+      <div class="component-grid">
+        <div class="component-item">
+          <div class="component-title">Border Radius</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-primary); border-radius: var(--radius);"></div>
+          </div>
+          <div class="component-code">border-radius: var(--radius); /* 16px */</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Border Radius (SM)</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-primary); border-radius: var(--radius-sm);"></div>
+          </div>
+          <div class="component-code">border-radius: var(--radius-sm); /* 12px */</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Border Radius (XS)</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-primary); border-radius: var(--radius-xs);"></div>
+          </div>
+          <div class="component-code">border-radius: var(--radius-xs); /* 10px */</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Sombra</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-background-light); box-shadow: var(--shadow);"></div>
+          </div>
+          <div class="component-code">box-shadow: var(--shadow);</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Sombra (MD)</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-background-light); box-shadow: var(--shadow-md);"></div>
+          </div>
+          <div class="component-code">box-shadow: var(--shadow-md);</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Ring Focus</div>
+          <div class="component-preview">
+            <div style="width: 100px; height: 100px; background: var(--color-background-light); box-shadow: var(--ring);"></div>
+          </div>
+          <div class="component-code">box-shadow: var(--ring);</div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Componentes UI -->
+    <section class="styleguide-section" id="components">
+      <h2 class="styleguide-subtitle">Componentes UI</h2>
+      
+      <!-- Botões -->
+      <h3 class="styleguide-subtitle">Botões</h3>
+      <div class="component-grid">
+        <div class="component-item">
+          <div class="component-title">Botão Primário</div>
+          <div class="component-preview">
+            <button class="btn">Botão Primário</button>
+          </div>
+          <div class="component-code">&lt;button class="btn"&gt;Botão Primário&lt;/button&gt;</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Botão Secundário</div>
+          <div class="component-preview">
+            <button class="btn secondary">Botão Secundário</button>
+          </div>
+          <div class="component-code">&lt;button class="btn secondary"&gt;Botão Secundário&lt;/button&gt;</div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Botão Ghost</div>
+          <div class="component-preview">
+            <button class="btn ghost">Botão Ghost</button>
+          </div>
+          <div class="component-code">&lt;button class="btn ghost"&gt;Botão Ghost&lt;/button&gt;</div>
+        </div>
+      </div>
+      
+      <!-- Cards -->
+      <h3 class="styleguide-subtitle">Cards</h3>
+      <div class="component-grid">
+        <div class="component-item">
+          <div class="component-title">Card Básico</div>
+          <div class="component-preview">
+            <div style="background: var(--color-background-light); border-radius: var(--radius); padding: 1rem; border: 1px solid rgba(255,255,255,.08);">
+              <h4>Título do Card</h4>
+              <p>Conteúdo do card com texto descritivo.</p>
+            </div>
+          </div>
+          <div class="component-code">&lt;div class="card"&gt;
+  &lt;h4&gt;Título do Card&lt;/h4&gt;
+  &lt;p&gt;Conteúdo do card...&lt;/p&gt;
+&lt;/div&gt;</div>
+        </div>
+      </div>
+      
+      <!-- Tooltips -->
+      <h3 class="styleguide-subtitle">Tooltips</h3>
+      <div class="component-grid">
+        <div class="component-item">
+          <div class="component-title">Tooltip (Hover para ver)</div>
+          <div class="component-preview">
+            <button class="btn ghost" style="position: relative;" data-tooltip="Este é um tooltip de exemplo">Hover para ver tooltip</button>
+          </div>
+          <div class="component-code">&lt;button data-tooltip="Este é um tooltip"&gt;Hover&lt;/button&gt;</div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Classes Utilitárias -->
+    <section class="styleguide-section" id="utilities">
+      <h2 class="styleguide-subtitle">Classes Utilitárias</h2>
+      
+      <div class="utility-grid">
+        <!-- Espaçamento -->
+        <div class="utility-category">
+          <h3 class="utility-title">Espaçamento</h3>
+          <div class="utility-list">
+            <div class="utility-item">
+              <span class="utility-class">.m-0</span>
+              <span class="utility-desc">margin: 0</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.m-1</span>
+              <span class="utility-desc">margin: var(--sp-4)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.m-2</span>
+              <span class="utility-desc">margin: var(--sp-8)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.m-3</span>
+              <span class="utility-desc">margin: var(--sp-12)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.m-4</span>
+              <span class="utility-desc">margin: var(--sp-16)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.p-*</span>
+              <span class="utility-desc">padding (mesmo padrão)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Flexbox -->
+        <div class="utility-category">
+          <h3 class="utility-title">Flexbox</h3>
+          <div class="utility-list">
+            <div class="utility-item">
+              <span class="utility-class">.flex</span>
+              <span class="utility-desc">display: flex</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.flex-col</span>
+              <span class="utility-desc">flex-direction: column</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.items-center</span>
+              <span class="utility-desc">align-items: center</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.justify-between</span>
+              <span class="utility-desc">justify-content: space-between</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.gap-*</span>
+              <span class="utility-desc">gap: var(--sp-*)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Grid -->
+        <div class="utility-category">
+          <h3 class="utility-title">Grid</h3>
+          <div class="utility-list">
+            <div class="utility-item">
+              <span class="utility-class">.grid</span>
+              <span class="utility-desc">display: grid</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.grid-cols-2</span>
+              <span class="utility-desc">grid-template-columns: repeat(2, 1fr)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.grid-cols-3</span>
+              <span class="utility-desc">grid-template-columns: repeat(3, 1fr)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.gap-*</span>
+              <span class="utility-desc">gap: var(--sp-*)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tipografia -->
+        <div class="utility-category">
+          <h3 class="utility-title">Tipografia</h3>
+          <div class="utility-list">
+            <div class="utility-item">
+              <span class="utility-class">.text-sm</span>
+              <span class="utility-desc">font-size: var(--fs-14)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.text-base</span>
+              <span class="utility-desc">font-size: var(--fs-16)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.text-lg</span>
+              <span class="utility-desc">font-size: var(--fs-18)</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.font-bold</span>
+              <span class="utility-desc">font-weight: 700</span>
+            </div>
+            <div class="utility-item">
+              <span class="utility-class">.text-center</span>
+              <span class="utility-desc">text-align: center</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Animações -->
+    <section class="styleguide-section" id="animations">
+      <h2 class="styleguide-subtitle">Animações</h2>
+      
+      <div class="animation-demo">
+        <div class="animation-item animate-fadeIn">fadeIn</div>
+        <div class="animation-item animate-pulse">pulse</div>
+        <div class="animation-item animate-spin">spin</div>
+        <div class="animation-item animate-bounce">bounce</div>
+        <div class="animation-item animate-slideInRight">slideIn</div>
+      </div>
+      
+      <h3 class="styleguide-subtitle">Classes de Animação</h3>
+      <div class="utility-list">
+        <div class="utility-item">
+          <span class="utility-class">.animate-fadeIn</span>
+          <span class="utility-desc">Fade in animation</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-fadeOut</span>
+          <span class="utility-desc">Fade out animation</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-slideInRight</span>
+          <span class="utility-desc">Slide in from right</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-pulse</span>
+          <span class="utility-desc">Pulsing animation</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-spin</span>
+          <span class="utility-desc">Spinning animation</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-bounce</span>
+          <span class="utility-desc">Bouncing animation</span>
+        </div>
+        <div class="utility-item">
+          <span class="utility-class">.animate-shake</span>
+          <span class="utility-desc">Shaking animation</span>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Acessibilidade -->
+    <section class="styleguide-section" id="accessibility">
+      <h2 class="styleguide-subtitle">Acessibilidade</h2>
+      
+      <h3 class="styleguide-subtitle">Contraste de Cores</h3>
+      <div class="component-grid">
+        <div class="component-item">
+          <div class="component-title">Texto sobre Fundo Escuro</div>
+          <div class="component-preview" style="background: var(--color-background); padding: 1rem;">
+            <p style="color: var(--color-text-primary);">Texto primário sobre fundo escuro</p>
+            <p style="color: var(--color-text-secondary);">Texto secundário sobre fundo escuro</p>
+          </div>
+        </div>
+        <div class="component-item">
+          <div class="component-title">Texto sobre Cor Primária</div>
+          <div class="component-preview" style="background: var(--color-primary); padding: 1rem;">
+            <p style="color: white;">Texto branco sobre cor primária</p>
+          </div>
+        </div>
+      </div>
+      
+      <h3 class="styleguide-subtitle">Foco Visível</h3>
+      <div class="component-preview">
+        <button class="btn">Botão com Foco Visível (Tab)</button>
+      </div>
+    </section>
+  </div>
+  
+  <script>
+    // Script para demonstrar animações ao clicar
+    document.querySelectorAll('.animation-item').forEach(item => {
+      item.addEventListener('click', function() {
+        // Remove todas as classes de animação
+        this.className = 'animation-item';
+        
+        // Força um reflow
+        void this.offsetWidth;
+        
+        // Adiciona a classe de animação correspondente
+        const animationClass = this.textContent.trim();
+        this.classList.add(`animate-${animationClass}`);
+      });
+    });
+  </script>
+</body>
+</html>

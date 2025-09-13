@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog da Vita Septem - Dicas e informações sobre saúde e bem-estar">
+  <title>Blog - Vita Septem</title>
+  <link rel="stylesheet" href="../assets/css/client/client.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="logo">
+            <img src="../assets/img/logo.png" alt="Vita Septem">
+            <span>Vita Septem</span>
+          </div>
+          <nav class="main-nav">
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="sobre.html">Sobre</a></li>
+              <li><a href="products.html">Produtos</a></li>
+              <li><a href="colecoes.html">Coleções</a></li>
+              <li><a href="blog.html" class="active">Blog</a></li>
+              <li><a href="contact.html">Contato</a></li>
+            </ul>
+          </nav>
+          <div class="header-actions">
+            <button class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </button>
+            <button class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+              <span class="badge">3</span>
+            </button>
+            <a href="account.html" class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+            </a>
+            <button class="mobile-menu-toggle btn icon ghost" id="mobile-menu-toggle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-header">
+        <div class="logo">
+          <img src="../assets/img/logo.png" alt="Vita Septem">
+          <span>Vita Septem</span>
+        </div>
+        <button class="btn icon ghost" id="mobile-menu-close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="products.html">Produtos</a></li>
+          <li><a href="colecoes.html">Coleções</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="contact.html">Contato</a></li>
+          <li><a href="account.html">Minha Conta</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+      <div class="container">
+        <div class="section-header">
+          <h1>Blog de Saúde e Bem-estar</h1>
+          <p>Dicas, informações e novidades para uma vida mais saudável</p>
+        </div>
+        <div class="blog-categories">
+          <a href="blog.html" class="category active">Todos</a>
+          <a href="blog.html?category=nutrition" class="category">Nutrição</a>
+          <a href="blog.html?category=fitness" class="category">Fitness</a>
+          <a href="blog.html?category=wellness" class="category">Bem-estar</a>
+          <a href="blog.html?category=recipes" class="category">Receitas</a>
+          <a href="blog.html?category=supplements" class="category">Suplementação</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+      <div class="container">
+        <div class="featured-post-card">
+          <div class="featured-post-image">
+            <img src="../assets/img/blog/featured-post.jpg" alt="Importância da Vitamina D">
+          </div>
+          <div class="featured-post-content">
+            <div class="post-meta">
+              <span class="post-category">Nutrição</span>
+              <span class="post-date">15 Out 2023</span>
+            </div>
+            <h2>A Importância da Vitamina D para a Saúde: Muito Além dos Ossos</h2>
+            <p>Descubra por que a vitamina D é essencial para o sistema imunológico, saúde mental e prevenção de doenças crônicas. Saiba como garantir níveis adequados mesmo em dias nublados.</p>
+            <a href="blog-post.html?id=featured" class="btn primary">Ler Artigo Completo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts">
+      <div class="container">
+        <div class="blog-grid">
+          <!-- Post 1 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post1.jpg" alt="Importância das Vitaminas">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Nutrição</span>
+                <span class="post-date">12 Out 2023</span>
+              </div>
+              <h3>A Importância das Vitaminas no Dia a Dia</h3>
+              <p>Descubra como as vitaminas são essenciais para o funcionamento adequado do seu corpo e quais alimentos são ricos em cada tipo.</p>
+              <a href="blog-post.html?id=1" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+
+          <!-- Post 2 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post2.jpg" alt="Proteínas para Vegetarianos">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Nutrição</span>
+                <span class="post-date">05 Out 2023</span>
+              </div>
+              <h3>Fontes de Proteína para Vegetarianos</h3>
+              <p>Conheça as melhores fontes de proteína vegetal e como incorporá-las na sua dieta para garantir todos os nutrientes necessários.</p>
+              <a href="blog-post.html?id=2" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+
+          <!-- Post 3 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post3.jpg" alt="Suplementos para Imunidade">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Suplementação</span>
+                <span class="post-date">28 Set 2023</span>
+              </div>
+              <h3>Suplementos para Fortalecer a Imunidade</h3>
+              <p>Saiba quais suplementos podem ajudar a fortalecer seu sistema imunológico e como incorporá-los na sua rotina diária.</p>
+              <a href="blog-post.html?id=3" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+
+          <!-- Post 4 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post4.jpg" alt="Exercícios em Casa">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Fitness</span>
+                <span class="post-date">20 Set 2023</span>
+              </div>
+              <h3>5 Exercícios Eficazes para Fazer em Casa</h3>
+              <p>Aprenda exercícios simples que podem ser feitos em casa para manter a forma e melhorar sua saúde sem precisar de equipamentos.</p>
+              <a href="blog-post.html?id=4" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+
+          <!-- Post 5 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post5.jpg" alt="Receitas com Whey Protein">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Receitas</span>
+                <span class="post-date">15 Set 2023</span>
+              </div>
+              <h3>3 Receitas Deliciosas com Whey Protein</h3>
+              <p>Descubra como incorporar whey protein em receitas saborosas e nutritivas para aumentar seu consumo de proteínas.</p>
+              <a href="blog-post.html?id=5" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+
+          <!-- Post 6 -->
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="../assets/img/blog/post6.jpg" alt="Meditação para Iniciantes">
+            </div>
+            <div class="blog-content">
+              <div class="post-meta">
+                <span class="post-category">Bem-estar</span>
+                <span class="post-date">10 Set 2023</span>
+              </div>
+              <h3>Meditação para Iniciantes: Guia Completo</h3>
+              <p>Um guia passo a passo para começar a meditar e aproveitar todos os benefícios dessa prática para a saúde mental.</p>
+              <a href="blog-post.html?id=6" class="btn text">Ler Mais</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <a href="#" class="page active">1</a>
+          <a href="#" class="page">2</a>
+          <a href="#" class="page">3</a>
+          <span class="page-separator">...</span>
+          <a href="#" class="page">8</a>
+          <a href="#" class="page-nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Assine nossa Newsletter</h2>
+          <p>Receba novidades, dicas de saúde e ofertas exclusivas diretamente no seu email.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Seu melhor email" required>
+            <button type="submit" class="btn primary">Assinar</button>
+          </form>
+          <div class="newsletter-privacy">
+            <small>Ao assinar, você concorda com nossa <a href="privacy.html">Política de Privacidade</a>.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <img src="../assets/img/logo.png" alt="Vita Septem">
+              <span>Vita Septem</span>
+            </div>
+            <p>Suplementos naturais para uma vida mais saudável e equilibrada. Qualidade e bem-estar em cada produto.</p>
+            <div class="social-links">
+              <a href="https://facebook.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+              </a>
+              <a href="https://instagram.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path></svg>
+              </a>
+              <a href="https://twitter.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg>
+              </a>
+              <a href="https://youtube.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Produtos</h4>
+            <ul>
+              <li><a href="products.html?category=vitamins">Vitaminas</a></li>
+              <li><a href="products.html?category=minerals">Minerais</a></li>
+              <li><a href="products.html?category=proteins">Proteínas</a></li>
+              <li><a href="products.html?category=aminoacids">Aminoácidos</a></li>
+              <li><a href="products.html?category=wellness">Bem-estar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Informações</h4>
+            <ul>
+              <li><a href="sobre.html">Sobre Nós</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="faq.html">Perguntas Frequentes</a></li>
+              <li><a href="contact.html">Contato</a></li>
+              <li><a href="privacy.html">Política de Privacidade</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Atendimento</h4>
+            <ul>
+              <li><a href="account.html">Minha Conta</a></li>
+              <li><a href="#">Rastreamento de Pedidos</a></li>
+              <li><a href="#">Envio e Entrega</a></li>
+              <li><a href="#">Trocas e Devoluções</a></li>
+              <li><a href="#">Termos e Condições</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 Vita Septem. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

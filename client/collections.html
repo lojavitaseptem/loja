@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Vita Septem's collections of premium supplements and wellness products">
+  <title>Collections - Vita Septem</title>
+  <link rel="stylesheet" href="../assets/css/client/client.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="logo">
+            <img src="../assets/img/logo.png" alt="Vita Septem">
+            <span>Vita Septem</span>
+          </div>
+          <nav class="main-nav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="collections.html" class="active">Collections</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="header-actions">
+            <button class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </button>
+            <button class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+              <span class="badge">3</span>
+            </button>
+            <a href="account.html" class="btn icon ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+            </a>
+            <button class="mobile-menu-toggle btn icon ghost" id="mobile-menu-toggle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-header">
+        <div class="logo">
+          <img src="../assets/img/logo.png" alt="Vita Septem">
+          <span>Vita Septem</span>
+        </div>
+        <button class="btn icon ghost" id="mobile-menu-close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">My Account</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Collections Header -->
+    <section class="collections-header">
+      <div class="container">
+        <div class="section-header">
+          <h1>Our Collections</h1>
+          <p>Discover our carefully curated collections of premium supplements</p>
+        </div>
+        <div class="collections-filter">
+          <button class="filter-btn active" data-filter="all">All Collections</button>
+          <button class="filter-btn" data-filter="vitamins">Vitamins</button>
+          <button class="filter-btn" data-filter="minerals">Minerals</button>
+          <button class="filter-btn" data-filter="proteins">Proteins</button>
+          <button class="filter-btn" data-filter="wellness">Wellness</button>
+          <button class="filter-btn" data-filter="bundles">Bundles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section class="featured-collection">
+      <div class="container">
+        <div class="featured-collection-card">
+          <div class="featured-collection-image">
+            <img src="../assets/img/collections/featured-collection.jpg" alt="Immunity Boost Collection">
+          </div>
+          <div class="featured-collection-content">
+            <span class="collection-badge">Featured Collection</span>
+            <h2>Immunity Boost Collection</h2>
+            <p>Our most comprehensive immunity support collection featuring Vitamin C, Zinc, Vitamin D3, and Elderberry supplements. Designed to strengthen your immune system year-round.</p>
+            <div class="collection-meta">
+              <span>4 Products</span>
+              <span>Save 20%</span>
+            </div>
+            <a href="products.html?collection=immunity" class="btn primary">View Collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="collections-grid-section">
+      <div class="container">
+        <div class="collections-grid">
+          <!-- Collection 1 - Vitamins -->
+          <div class="collection-card" data-category="vitamins">
+            <div class="collection-image">
+              <img src="../assets/img/collections/vitamins.jpg" alt="Essential Vitamins Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Essential Vitamins</h3>
+              <p>A complete range of essential vitamins to support your daily health needs.</p>
+              <div class="collection-meta">
+                <span>8 Products</span>
+                <span>Save 15%</span>
+              </div>
+              <a href="products.html?collection=essential-vitamins" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 2 - Proteins -->
+          <div class="collection-card" data-category="proteins">
+            <div class="collection-image">
+              <img src="../assets/img/collections/proteins.jpg" alt="Premium Proteins Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Premium Proteins</h3>
+              <p>High-quality protein supplements for muscle recovery and growth.</p>
+              <div class="collection-meta">
+                <span>6 Products</span>
+                <span>Save 10%</span>
+              </div>
+              <a href="products.html?collection=premium-proteins" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 3 - Wellness -->
+          <div class="collection-card" data-category="wellness">
+            <div class="collection-image">
+              <img src="../assets/img/collections/wellness.jpg" alt="Daily Wellness Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Daily Wellness</h3>
+              <p>Support your overall wellbeing with our daily wellness supplements.</p>
+              <div class="collection-meta">
+                <span>5 Products</span>
+                <span>Save 12%</span>
+              </div>
+              <a href="products.html?collection=daily-wellness" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 4 - Minerals -->
+          <div class="collection-card" data-category="minerals">
+            <div class="collection-image">
+              <img src="../assets/img/collections/minerals.jpg" alt="Essential Minerals Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Essential Minerals</h3>
+              <p>Key minerals to support bone health, energy production, and more.</p>
+              <div class="collection-meta">
+                <span>7 Products</span>
+                <span>Save 15%</span>
+              </div>
+              <a href="products.html?collection=essential-minerals" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 5 - Bundles -->
+          <div class="collection-card" data-category="bundles">
+            <div class="collection-image">
+              <img src="../assets/img/collections/starter-bundle.jpg" alt="Starter Bundle Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Starter Bundle</h3>
+              <p>The perfect introduction to our most popular supplements.</p>
+              <div class="collection-meta">
+                <span>4 Products</span>
+                <span>Save 20%</span>
+              </div>
+              <a href="products.html?collection=starter-bundle" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 6 - Bundles -->
+          <div class="collection-card" data-category="bundles">
+            <div class="collection-image">
+              <img src="../assets/img/collections/fitness-bundle.jpg" alt="Fitness Bundle Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Fitness Bundle</h3>
+              <p>Everything you need to support your fitness journey and goals.</p>
+              <div class="collection-meta">
+                <span>5 Products</span>
+                <span>Save 18%</span>
+              </div>
+              <a href="products.html?collection=fitness-bundle" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 7 - Vitamins -->
+          <div class="collection-card" data-category="vitamins">
+            <div class="collection-image">
+              <img src="../assets/img/collections/vitamin-b.jpg" alt="B Complex Collection">
+            </div>
+            <div class="collection-content">
+              <h3>B Complex Collection</h3>
+              <p>Complete range of B vitamins to support energy and brain function.</p>
+              <div class="collection-meta">
+                <span>6 Products</span>
+                <span>Save 12%</span>
+              </div>
+              <a href="products.html?collection=b-complex" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+
+          <!-- Collection 8 - Wellness -->
+          <div class="collection-card" data-category="wellness">
+            <div class="collection-image">
+              <img src="../assets/img/collections/sleep-wellness.jpg" alt="Sleep & Relaxation Collection">
+            </div>
+            <div class="collection-content">
+              <h3>Sleep & Relaxation</h3>
+              <p>Natural supplements to support quality sleep and stress reduction.</p>
+              <div class="collection-meta">
+                <span>4 Products</span>
+                <span>Save 15%</span>
+              </div>
+              <a href="products.html?collection=sleep-relaxation" class="btn secondary">View Collection</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscription Banner -->
+    <section class="subscription-banner">
+      <div class="container">
+        <div class="subscription-content">
+          <h2>Save 25% with Subscription</h2>
+          <p>Subscribe to any collection and save 25% on your first order, plus 15% on all future deliveries. Cancel or modify anytime.</p>
+          <a href="#" class="btn primary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <img src="../assets/img/logo.png" alt="Vita Septem">
+              <span>Vita Septem</span>
+            </div>
+            <p>Natural supplements for a healthier and more balanced life. Quality and wellness in every product.</p>
+            <div class="social-links">
+              <a href="https://facebook.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+              </a>
+              <a href="https://instagram.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path></svg>
+              </a>
+              <a href="https://twitter.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg>
+              </a>
+              <a href="https://youtube.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="products.html?category=vitamins">Vitamins</a></li>
+              <li><a href="products.html?category=minerals">Minerals</a></li>
+              <li><a href="products.html?category=proteins">Proteins</a></li>
+              <li><a href="products.html?category=aminoacids">Amino Acids</a></li>
+              <li><a href="products.html?category=wellness">Wellness</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Information</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Customer Service</h4>
+            <ul>
+              <li><a href="account.html">My Account</a></li>
+              <li><a href="#">Order Tracking</a></li>
+              <li><a href="#">Shipping & Delivery</a></li>
+              <li><a href="#">Returns & Exchanges</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 Vita Septem. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
